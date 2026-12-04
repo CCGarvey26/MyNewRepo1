@@ -1,5 +1,5 @@
 
-/* My Travel Blog - Shared Stylesheet */
+/* My Travel Blog - Chapter 3 Shared Stylesheet */
 
 /* CSS Custom Properties */
 :root {
@@ -16,11 +16,12 @@ body {
     background-color: var(--background-color);
     color: var(--text-color);
     font-family: var(--body-font);
+    line-height: 1.6;
     margin: 0;
     padding: 20px;
 }
 
-/* Main Heading */
+/* Main Headings */
 h1 {
     color: var(--primary-color);
     font-family: var(--heading-font);
@@ -36,10 +37,15 @@ h2 {
 p {
     color: var(--text-color);
     font-family: var(--body-font);
-    line-height: 1.6;
 }
 
-/* Main Navigation */
+/* Header Styling */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation Styling */
 nav {
     background-color: var(--primary-color);
     padding: 15px;
@@ -48,7 +54,7 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin-right: 20px;
+    margin: 0 12px;
 }
 
 /* Visited Navigation Links */
@@ -58,8 +64,14 @@ nav a:visited {
 
 /* Hover Navigation Links */
 nav a:hover {
-    color: #FFD166;
+    color: var(--accent-color);
     text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 25px auto;
 }
 
 /* Highlighted Content */
@@ -72,4 +84,11 @@ nav a:hover {
 /* Unique Main Heading */
 #main-heading {
     text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
 }
