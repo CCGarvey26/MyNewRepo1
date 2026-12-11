@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Request</title>
+    <link rel="stylesheet" href="ch9lab.css">
+</head>
+
+<body>
+
+    <h1>Trip Request</h1>
+
+    <form id="request" method="post" action="https://api.web3forms.com/submit">
+
+        <input type="hidden"
+               name="access_key"
+               value="YOUR_ACCESS_KEY_HERE">
+
+        <input type="hidden"
+               name="subject"
+               value="Chapter 9 Trip Request">
+
+        <div class="form-row">
+            <label for="full-name">Full Name:</label>
+
+            <input type="text"
+                   id="full-name"
+                   name="full-name"
+                   required>
+        </div>
+
+        <div class="form-row">
+            <label for="email">Email Address:</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+        </div>
+
+        <div class="form-row">
+            <label for="travel-blog">Your travel blog (optional):</label>
+
+            <input type="url"
+                   id="travel-blog"
+                   name="travel-blog"
+                   placeholder="https://">
+        </div>
+
+        <div class="form-row">
+            <label for="travelers">Number of travelers:</label>
+
+            <input type="number"
+                   id="travelers"
+                   name="travelers"
+                   min="1"
+                   max="12"
+                   value="2">
+        </div>
+
+        <div class="form-row">
+            <label for="departure">Departure date:</label>
+
+            <input type="date"
+                   id="departure"
+                   name="departure"
+                   min="2027-01-01">
+        </div>
+
+        <div class="form-row">
+            <label for="budget">Budget:</label>
+
+            <input type="range"
+                   id="budget"
+                   name="budget"
+                   min="500"
+                   max="5000"
+                   step="100"
+                   value="2500"
+                   oninput="document.getElementById('budget-display').textContent = '$' + this.value">
+
+            <output id="budget-display"
+                    class="budget-value"
+                    for="budget">$2500</output>
+        </div>
+
+        <div class="form-row">
+            <label for="folder-color">Pick a color for your trip folder:</label>
+
+            <input type="color"
+                   id="folder-color"
+                   name="folder-color"
+                   value="#1f3a5f">
+        </div>
+
+        <div class="form-row">
+            <label for="favorite-city">Favorite city:</label>
+
+            <input type="text"
+                   id="favorite-city"
+                   name="favorite-city"
+                   list="cities">
+
+            <datalist id="cities">
+                <option value="Nashville"></option>
+                <option value="Rome"></option>
+                <option value="Paris"></option>
+                <option value="Tokyo"></option>
+                <option value="London"></option>
+            </datalist>
+        </div>
+
+        <div class="form-row">
+            <label for="postal-code">ZIP or postal code:</label>
+
+            <input type="text"
+                   id="postal-code"
+                   name="postal-code"
+                   pattern="[0-9]{5}(-[0-9]{4})?"
+                   title="Enter a 5-digit US ZIP code or ZIP+4, such as 37201 or 37201-1234."
+                   placeholder="37201">
+        </div>
+
+        <div class="submit-row">
+            <button type="submit">Send Trip Request</button>
+        </div>
+
+    </form>
+
+    <footer>
+        <p>&copy; 2026 Cayden Garvey</p>
+
+        <p>
+            Email:
+            <a href="mailto:ccgarvey@mail.lipscomb.edu">
+                ccgarvey@mail.lipscomb.edu
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
