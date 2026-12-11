@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Inquiry</title>
+    <link rel="stylesheet" href="ch9lab.css">
+</head>
+
+<body>
+
+    <h1>Plan Your Trip</h1>
+
+    <form id="inquiry" method="post" action="#">
+
+        <div class="form-row">
+            <label for="full-name">Full Name:</label>
+            <input type="text"
+                   id="full-name"
+                   name="full-name"
+                   required
+                   accesskey="n"
+                   tabindex="1">
+        </div>
+
+        <div class="form-row">
+            <label for="email">Email Address:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+        </div>
+
+        <div class="form-row">
+            <label for="destination">Destination:</label>
+
+            <select id="destination" name="destination">
+
+                <optgroup label="Europe">
+                    <option value="italy" selected>Italy</option>
+                    <option value="france">France</option>
+                    <option value="spain">Spain</option>
+                </optgroup>
+
+                <optgroup label="Asia">
+                    <option value="japan">Japan</option>
+                    <option value="thailand">Thailand</option>
+                    <option value="south-korea">South Korea</option>
+                </optgroup>
+
+            </select>
+        </div>
+
+        <fieldset>
+            <legend>Travel style</legend>
+
+            <span class="choice">
+                <input type="radio"
+                       id="adventure"
+                       name="travel-style"
+                       value="adventure"
+                       checked>
+                <label for="adventure">Adventure</label>
+            </span>
+
+            <span class="choice">
+                <input type="radio"
+                       id="relaxation"
+                       name="travel-style"
+                       value="relaxation">
+                <label for="relaxation">Relaxation</label>
+            </span>
+
+            <span class="choice">
+                <input type="radio"
+                       id="cultural"
+                       name="travel-style"
+                       value="cultural">
+                <label for="cultural">Cultural Exploration</label>
+            </span>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Extras</legend>
+
+            <span class="choice">
+                <input type="checkbox"
+                       id="insurance"
+                       name="extras"
+                       value="travel-insurance">
+                <label for="insurance">Travel Insurance</label>
+            </span>
+
+            <span class="choice">
+                <input type="checkbox"
+                       id="transportation"
+                       name="extras"
+                       value="airport-transportation">
+                <label for="transportation">Airport Transportation</label>
+            </span>
+
+            <span class="choice">
+                <input type="checkbox"
+                       id="tours"
+                       name="extras"
+                       value="guided-tours">
+                <label for="tours">Guided Tours</label>
+            </span>
+
+        </fieldset>
+
+        <div class="form-row">
+            <label for="comments">Questions and Comments:</label>
+
+            <textarea id="comments"
+                      name="comments"
+                      rows="5"
+                      cols="30"></textarea>
+        </div>
+
+        <div class="submit-row">
+            <input type="image"
+                   src="images/send-button.png"
+                   alt="Send your inquiry">
+        </div>
+
+    </form>
+
+    <footer>
+        <p>&copy; 2026 Cayden Garvey</p>
+
+        <p>
+            Email:
+            <a href="mailto:ccgarvey@mail.lipscomb.edu">
+                ccgarvey@mail.lipscomb.edu
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
