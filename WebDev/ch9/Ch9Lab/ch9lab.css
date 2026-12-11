@@ -1,0 +1,195 @@
+
+/* Chapter 9 Lab 9.1 - Trip Inquiry Form */
+
+body {
+    background-color: #F5F7FA;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    background-color: #1F3A5F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+form {
+    background-color: #E1EEF2;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #B8CDD6;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.form-row {
+    margin-bottom: 18px;
+}
+
+label {
+    display: inline-block;
+    width: 210px;
+    text-align: right;
+    margin-right: 12px;
+    vertical-align: top;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 280px;
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+fieldset {
+    border: 1px solid #7895A5;
+    border-radius: 5px;
+    margin: 20px 0;
+    padding: 15px;
+}
+
+legend {
+    color: #1F3A5F;
+    font-weight: bold;
+}
+
+fieldset label {
+    width: auto;
+    text-align: left;
+    margin-right: 15px;
+}
+
+.choice {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #4682B4;
+    background-color: #FFFDE7;
+}
+
+input[type="image"] {
+    width: 180px;
+    height: auto;
+    cursor: pointer;
+}
+
+input[type="image"]:focus-visible,
+input[type="radio"]:focus-visible,
+input[type="checkbox"]:focus-visible,
+button:focus-visible {
+    outline: 3px solid #4682B4;
+    outline-offset: 3px;
+}
+
+.submit-row {
+    text-align: center;
+    margin-top: 25px;
+}
+
+footer {
+    background-color: #1F3A5F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Chapter 9 Lab 9.2 - Trip Request Form */
+
+#request input[type="url"],
+#request input[type="number"],
+#request input[type="date"] {
+    width: 280px;
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#request input[type="range"] {
+    width: 280px;
+    max-width: 100%;
+}
+
+#request input[type="color"] {
+    width: 70px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#request input:focus {
+    outline: 3px solid #4682B4;
+    background-color: #FFFDE7;
+}
+
+.budget-value {
+    display: block;
+    margin-left: 226px;
+    color: #1F3A5F;
+    font-weight: bold;
+}
+
+button[type="submit"] {
+    background-color: #1F3A5F;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #39758A;
+}
+
+@media (max-width: 650px) {
+    .form-row label {
+        display: block;
+        width: auto;
+        text-align: left;
+        margin-bottom: 5px;
+    }
+
+    .budget-value {
+        margin-left: 0;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
